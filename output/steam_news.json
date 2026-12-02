@@ -145,6 +145,15 @@
   },
   {
     "appid": 1623730,
+    "title": "Palworld покорила новую вершину в Steam: 99% положительных оценок в 14 тысячах свежих обзоров",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004649",
+    "author": "",
+    "published": "1796149174",
+    "summary": "<img src=\"https://i.playground.ru/e/rS3u5c8ehQXgEz4SKhHKzA.jpeg\"/>\n              <br />\n                                                                                <p>Выживач с коллекционированием существ Palworld от студии Pocketpair продолжает уверенно удерживать любовь игроков спустя несколько месяцев после полноценного релиза. На странице проекта в Steam показатель недавних пользовательски",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 1623730,
     "title": "Palworld × Dune: Awakening Steam Bundle Is Out Now!",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986596",
     "author": "pocketpair_admin",
@@ -204,15 +213,6 @@
     "author": "",
     "published": "1793178804",
     "summary": "<img src=\"https://i.playground.ru/e/ms6buuErajaKdmCKAL6KPg.png\"/>\n              <br />\n                                                                                <p>Генеральный директор Pocketpair Такуро Мидзобэ заявил, что порт Palworld на Nintendo Switch 2 возможен, если Nintendo будет готова сесть за стол переговоров. Это происходит на фоне продолжающейся судебной тяжбы между компаниями: в",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 1623730,
-    "title": "Palworld × Graveyard Keeper 2 Steam Bundle is Out Now!",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302229254",
-    "author": "pocketpair_dev",
-    "published": "1793150513",
-    "summary": "[p][img src=\"{STEAM_CLAN_IMAGE}/40671762/7b16685a6c7de8cdc3c77001fb9b65fa18e855a6.png\"][/img][/p][p]We're thrilled to announce that the Palworld × Graveyard Keeper 2 Steam Bundle is now officially available![/p][p][/p][p]Whether you'd rather explore a vast world alongside mysterious Pals or restore a town, manage a graveyard, and put the undead to work, there's plenty of adventure waiting for you!",
     "source": "Steam News API"
   }
 ]

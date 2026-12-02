@@ -96,6 +96,12 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1847920302251353  
   摘要: <img src="https://i.playground.ru/e/cFYB9h2yceV9dTjn9ufQoQ.jpeg"/>               <br />                                                                                 <p>В Москве завершился международный турнир по Counter-Strike 2, ставший одним из главных событий II Московской …
 
+- **Palworld покорила новую вершину в Steam: 99% положительных оценок в 14 тысячах свежих обзоров**  
+  发布: 1796149174  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004649  
+  摘要: <img src="https://i.playground.ru/e/rS3u5c8ehQXgEz4SKhHKzA.jpeg"/>               <br />                                                                                 <p>Выживач с коллекционированием существ Palworld от студии Pocketpair продолжает уверенно удерживать любовь игр…
+
 - **Palworld × Dune: Awakening Steam Bundle Is Out Now!**  
   发布: 1795716037  
   来源: Steam News API  
@@ -137,9 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1847920302230216  
   摘要: <img src="https://i.playground.ru/e/ms6buuErajaKdmCKAL6KPg.png"/>               <br />                                                                                 <p>Генеральный директор Pocketpair Такуро Мидзобэ заявил, что порт Palworld на Nintendo Switch 2 возможен, если N…
-
-- **Palworld × Graveyard Keeper 2 Steam Bundle is Out Now!**  
-  发布: 1793150513  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302229254  
-  摘要: [p][img src="{STEAM_CLAN_IMAGE}/40671762/7b16685a6c7de8cdc3c77001fb9b65fa18e855a6.png"][/img][/p][p]We're thrilled to announce that the Palworld × Graveyard Keeper 2 Steam Bundle is now officially available![/p][p][/p][p]Whether you'd rather explore a vast world alongside mysteri…

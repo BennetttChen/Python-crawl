@@ -1,11 +1,5 @@
 # Bilibili PGC Timeline
 
-- **雪王来了！**  
-  发布: 11:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss283870  
-  摘要: 11:00
-
 - **苏东坡与杭州的故事**  
   发布: 10:00  
   来源: Bilibili Timeline (legacy)  
@@ -118,4 +112,10 @@
   发布: 17:00  
   来源: Bilibili Timeline (legacy)  
   链接: https://www.bilibili.com/bangumi/play/ss324706  
+  摘要: 17:00
+
+- **好奇心俱乐部（ Question Club）中文配音**  
+  发布: 17:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss324710  
   摘要: 17:00
