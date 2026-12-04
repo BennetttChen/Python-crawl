@@ -1,5 +1,17 @@
 # Steam News
 
+- **Dota 2 получила продолжение "Тёмного карнавала" - обновление добавило кооперативный режим на четверых и новый ландшафт**  
+  发布: 1796284957  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571964  
+  摘要: <img src="https://i.playground.ru/e/jA6BTfr1d1czspq1GV0snQ.png"/>               <br />                                                                                 <p>Valve выпустила крупное обновление «Вселенский хаос» для Dota 2, которое продолжает сюжет события «Тёмный карн…
+
+- **The Dark Carnival Returns: Cosmic Chaos is Here**  
+  发布: 1796257501  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570780  
+  摘要: [img]{STEAM_CLAN_LOC_IMAGE}/3703047/22899be7a400f1b3da2bf9b0f267e93a4566c922.png[/img]  You've all waited patiently -- most of you, anyway, not you, yes you, we see you, stop fidgeting -- and now you can finally stop all that patient waiting and begin the considerably less pleasa…
+
 - **7.42a Gameplay Patch**  
   发布: 1795563544  
   来源: Steam News API  
@@ -36,17 +48,11 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1846018067925681  
   摘要: <img src="https://i.playground.ru/e/GW8W6FVboA8d86KpT-cu6g.png"/>               <br />                                                                                 <p>В Dota 2 вышла сокровищница Trove of Terror. Она принесла 19 косметических предметов, включая 15 наборов уровн…
 
-- **Inside the Trove of Terror**  
-  发布: 1791332561  
+- **Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи**  
+  发布: 1796280561  
   来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067924633  
-  摘要: [p][img src="{STEAM_CLAN_LOC_IMAGE}/3703047/44e04da47da8b634dee235756e4ffa1234879b40.png"][/img][/p][p]Some time ago, a time now none of us can quite recall, we began to set our minds on matters of the monstrous. Our work has always concerned itself with the manufacture of fright…
-
-- **7.41f Gameplay Patch**  
-  发布: 1789497865  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262705400  
-  摘要: [p]Patch 7.41f is out now and you can check out the patch notes [url="https://www.dota2.com/patches/7.41f"]here[/url].[/p]  In addition, we've recently addressed the following issues: [list] [*] Fixed spot on map near the top Roshan Pit where a hero could hide within the geometry…
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571742  
+  摘要: <img src="https://i.playground.ru/e/Gtv8Np5dozkDIOuZveMqbQ.png"/>               <br />                                                       <p>Уже бывший ведущий инженер Valve Альфред Рейнольдс поговорил с журналистами из Kiwi Talkz и поделился занятными историями о работе с сам…
 
 - **Counter-Strike 2 Update**  
   发布: 1795474927  
@@ -90,11 +96,11 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880481353  
   摘要: [p]\[ GAMEPLAY ][/p][list][*][p]Bomb defusal in Retakes mode will now instantly finish when there is sufficient time remaining in the round and no active utility remains to prevent the defuse.[/p][/*][*][p]Reduced freeze time and round restart delay in Retakes mode.[/p][/*][*][p]…
 
-- **Российская 1w выиграла "Московские киберигры 2026" по Counter-Strike 2 и обеспечила себе место на мейджоре**  
-  发布: 1793699556  
+- **Palworld: Side by Side Arrives December 15!**  
+  发布: 1796346027  
   来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1847920302251353  
-  摘要: <img src="https://i.playground.ru/e/cFYB9h2yceV9dTjn9ufQoQ.jpeg"/>               <br />                                                                                 <p>В Москве завершился международный турнир по Counter-Strike 2, ставший одним из главных событий II Московской …
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575831  
+  摘要: [p]Pal Tamers![/p][p][/p][p]Palworld's upcoming v1.1 update, Side by Side, is coming on December 15![/p][p]Among the new additions coming with this update, you'll finally be able to recruit the tower bosses as allies![/p][p]We've released a new update announcement trailer featuri…
 
 - **Palworld покорила новую вершину в Steam: 99% положительных оценок в 14 тысячах свежих обзоров**  
   发布: 1796149174  
@@ -137,9 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1847920302235869  
   摘要: <img width="900" height="507" src="https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/palworld-developer-pocketpair-indie-game-studio-bucky-john-buckley.jpg"/><p>Pocketpair's John Buckley contemplates what makes a studio indie, asserting that the most important factor is …
-
-- **Глава Pocketpair допустил порт Palworld на Switch 2 - при условии переговоров с Nintendo**  
-  发布: 1793178804  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1847920302230216  
-  摘要: <img src="https://i.playground.ru/e/ms6buuErajaKdmCKAL6KPg.png"/>               <br />                                                                                 <p>Генеральный директор Pocketpair Такуро Мидзобэ заявил, что порт Palworld на Nintendo Switch 2 возможен, если N…
