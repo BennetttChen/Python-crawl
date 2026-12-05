@@ -145,6 +145,24 @@
   },
   {
     "appid": 1623730,
+    "title": "Palworld Side by Side update launches December 15",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
+    "author": "",
+    "published": "1796372348",
+    "summary": "Palworld: Side by Side, the version 1.1 update for the open-world survival crafting and monster-collecting game Palworld, will launch on December 15, 2026.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/1155598102id30336gol.webp\" alt /></p><p>Read the full article here: https://www.gamingonlinux.com/2026/12/palworld-side-by-side-update-launches-december-15/</p>",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 1623730,
+    "title": "Palworld получит обновление Side by Side 15 декабря - игроки смогут завербовать боссов башен",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567576633",
+    "author": "",
+    "published": "1796366405",
+    "summary": "<img src=\"https://i.playground.ru/e/zl04lvdLY3wbhlwZ0IHduw.jpeg\"/>\n              <br />\n                                                                                <p>Pocketpair объявила дату выхода крупного обновления 1.1 для Palworld. Апдейт под названием Side by Side станет доступен 15 декабря и добавит в игру несколько нововведений. Одно из самых заметных изменений уже показали в новом тре",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 1623730,
     "title": "Palworld: Side by Side Arrives December 15!",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575831",
     "author": "pocketpair_admin",
@@ -195,24 +213,6 @@
     "author": "",
     "published": "1794985054",
     "summary": "<img src=\"https://i.playground.ru/e/Dx1njcc1ZDDmCDtEbGFyxw.jpeg\"/>\n              <br />\n                                                                                <p>Pocketpair пока не спешит раскрывать подробности следующих обновлений Palworld и Palfarm. Причина, по словам руководителя отдела коммуникаций и издательской деятельности студии Джона Бакли, довольно проста: накануне выхода Grand ",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 1623730,
-    "title": "Pocketpair объяснила, почему считает себя инди-студией даже после успеха Palworld",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1847920302237476",
-    "author": "",
-    "published": "1793343306",
-    "summary": "<img src=\"https://i.playground.ru/e/-pTMDHwV9yX2upL3B_oPCw.jpeg\"/>\n              <br />\n                                                                                <p>Разработчик Palworld Pocketpair не собирается отказываться от статуса инди-студии, несмотря на стремительный рост компании и аудиторию игры, достигшую в этом году 40 миллионов человек. По мнению руководителя отдела издательской д",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 1623730,
-    "title": "Palworld dev says the studio still calls itself indie because of its \"genuine creative freedom\"",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1847920302235869",
-    "author": "editor@pcgamesn.com",
-    "published": "1793290988",
-    "summary": "<img width=\"900\" height=\"507\" src=\"https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/palworld-developer-pocketpair-indie-game-studio-bucky-john-buckley.jpg\"/><p>Pocketpair's John Buckley contemplates what makes a studio indie, asserting that the most important factor is its level of creative control.</p>\n<p>Read the full story on PCGamesN: <a href=\"https://www.pcgamesn.com/palworld/pocket",
     "source": "Steam News API"
   }
 ]

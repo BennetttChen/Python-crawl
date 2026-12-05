@@ -96,6 +96,18 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880481353  
   摘要: [p]\[ GAMEPLAY ][/p][list][*][p]Bomb defusal in Retakes mode will now instantly finish when there is sufficient time remaining in the round and no active utility remains to prevent the defuse.[/p][/*][*][p]Reduced freeze time and round restart delay in Retakes mode.[/p][/*][*][p]…
 
+- **Palworld Side by Side update launches December 15**  
+  发布: 1796372348  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920  
+  摘要: Palworld: Side by Side, the version 1.1 update for the open-world survival crafting and monster-collecting game Palworld, will launch on December 15, 2026.<p><img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/1155598102id30336gol.webp" alt /></p><p>Read the f…
+
+- **Palworld получит обновление Side by Side 15 декабря - игроки смогут завербовать боссов башен**  
+  发布: 1796366405  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567576633  
+  摘要: <img src="https://i.playground.ru/e/zl04lvdLY3wbhlwZ0IHduw.jpeg"/>               <br />                                                                                 <p>Pocketpair объявила дату выхода крупного обновления 1.1 для Palworld. Апдейт под названием Side by Side стане…
+
 - **Palworld: Side by Side Arrives December 15!**  
   发布: 1796346027  
   来源: Steam News API  
@@ -131,15 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110423022  
   摘要: <img src="https://i.playground.ru/e/Dx1njcc1ZDDmCDtEbGFyxw.jpeg"/>               <br />                                                                                 <p>Pocketpair пока не спешит раскрывать подробности следующих обновлений Palworld и Palfarm. Причина, по словам …
-
-- **Pocketpair объяснила, почему считает себя инди-студией даже после успеха Palworld**  
-  发布: 1793343306  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1847920302237476  
-  摘要: <img src="https://i.playground.ru/e/-pTMDHwV9yX2upL3B_oPCw.jpeg"/>               <br />                                                                                 <p>Разработчик Palworld Pocketpair не собирается отказываться от статуса инди-студии, несмотря на стремительный …
-
-- **Palworld dev says the studio still calls itself indie because of its "genuine creative freedom"**  
-  发布: 1793290988  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1847920302235869  
-  摘要: <img width="900" height="507" src="https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/10/palworld-developer-pocketpair-indie-game-studio-bucky-john-buckley.jpg"/><p>Pocketpair's John Buckley contemplates what makes a studio indie, asserting that the most important factor is …
