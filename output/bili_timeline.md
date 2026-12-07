@@ -96,6 +96,18 @@
   链接: https://www.bilibili.com/bangumi/play/ss247422  
   摘要: 10:00
 
+- **新米奇妙妙屋 第一季**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374576  
+  摘要: 10:00
+
+- **新米奇妙妙屋 第一季 中文配音**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374583  
+  摘要: 10:00
+
 - **雪王来了！**  
   发布: 11:00  
   来源: Bilibili Timeline (legacy)  
@@ -107,15 +119,3 @@
   来源: Bilibili Timeline (legacy)  
   链接: https://www.bilibili.com/bangumi/play/ss263198  
   摘要: 10:00
-
-- **镇魂街 第五季**  
-  发布: 11:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss119021  
-  摘要: 11:00
-
-- **雪王来了！**  
-  发布: 11:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss283870  
-  摘要: 11:00
