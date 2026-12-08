@@ -1,5 +1,11 @@
 # Steam News
 
+- **Dota 2 Update - 12/7/2026**  
+  发布: 1796687563  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589435  
+  摘要: [p]Over the past few days we've made various bug fixes and improvements:[/p]  [b]Midway of Madness[/b] [list] [*] Games now award Seeing Stones for playing and half a candyworks reroll if Cogliacci is defeated [*] Cogs earned now scale by 10% for each difficulty level above Diffi…
+
 - **Dota 2 получила продолжение "Тёмного карнавала" - обновление добавило кооперативный режим на четверых и новый ландшафт**  
   发布: 1796284957  
   来源: Steam News API  
@@ -41,12 +47,6 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425804  
   摘要: [img]{STEAM_CLAN_LOC_IMAGE}/3703047/adf1013ad1d68cac20ef37fe8bdb5282c3d9c245.png[/img]  [p]Patch 7.42 is out now and you can check out the patch notes [url="https://www.dota2.com/patches/7.42"]here[/url].  In addition, we've made the following improvements and bug fixes: [list] […
-
-- **В Dota 2 добавили сокровищницу Trove of Terror - новая аркана на Tidehunter и возвращение арканы Drow Ranger**  
-  发布: 1791368107  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1846018067925681  
-  摘要: <img src="https://i.playground.ru/e/GW8W6FVboA8d86KpT-cu6g.png"/>               <br />                                                                                 <p>В Dota 2 вышла сокровищница Trove of Terror. Она принесла 19 косметических предметов, включая 15 наборов уровн…
 
 - **Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи**  
   发布: 1796280561  

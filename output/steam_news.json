@@ -1,6 +1,15 @@
 [
   {
     "appid": 570,
+    "title": "Dota 2 Update - 12/7/2026",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589435",
+    "author": "Vatyx",
+    "published": "1796687563",
+    "summary": "[p]Over the past few days we've made various bug fixes and improvements:[/p]\n\n[b]Midway of Madness[/b]\n[list]\n[*] Games now award Seeing Stones for playing and half a candyworks reroll if Cogliacci is defeated\n[*] Cogs earned now scale by 10% for each difficulty level above Difficulty 1\n[*] Cooldowns are now refreshed after boss rounds\n[*] Fixed the achievement related to dealing 1,000,000 damage ",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 570,
     "title": "Dota 2 получила продолжение \"Тёмного карнавала\" - обновление добавило кооперативный режим на четверых и новый ландшафт",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571964",
     "author": "",
@@ -60,15 +69,6 @@
     "author": "flynnch",
     "published": "1795032046",
     "summary": "[img]{STEAM_CLAN_LOC_IMAGE}/3703047/adf1013ad1d68cac20ef37fe8bdb5282c3d9c245.png[/img]\n\n[p]Patch 7.42 is out now and you can check out the patch notes [url=\"https://www.dota2.com/patches/7.42\"]here[/url].\n\nIn addition, we've made the following improvements and bug fixes:\n[list]\n[*] Added functionality to bind hotkeys for individual abilities on Invoker's Invoked Spells, Largo's songs, and Kez's Sa",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 570,
-    "title": "В Dota 2 добавили сокровищницу Trove of Terror - новая аркана на Tidehunter и возвращение арканы Drow Ranger",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1846018067925681",
-    "author": "",
-    "published": "1791368107",
-    "summary": "<img src=\"https://i.playground.ru/e/GW8W6FVboA8d86KpT-cu6g.png\"/>\n              <br />\n                                                                                <p>В Dota 2 вышла сокровищница Trove of Terror. Она принесла 19 косметических предметов, включая 15 наборов уровня Immortal и две арканы — для Drow Ranger и Tidehunter.</p>                                                        <p>Ра",
     "source": "Steam News API"
   },
   {
