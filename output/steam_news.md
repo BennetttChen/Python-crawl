@@ -48,6 +48,12 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425804  
   摘要: [img]{STEAM_CLAN_LOC_IMAGE}/3703047/adf1013ad1d68cac20ef37fe8bdb5282c3d9c245.png[/img]  [p]Patch 7.42 is out now and you can check out the patch notes [url="https://www.dota2.com/patches/7.42"]here[/url].  In addition, we've made the following improvements and bug fixes: [list] […
 
+- **Playoffs at the PGL Singapore Major**  
+  发布: 1796750502  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272  
+  摘要: [img]https://clan.fastly.steamstatic.com/images/3381077/337a1000a0f1527221309a0505207d3b464f07de.png[/img]  The Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Indoor Stadium to compete for a Major Championship.   In Stage III, FUR…
+
 - **Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи**  
   发布: 1796280561  
   来源: Steam News API  
@@ -89,12 +95,6 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746  
   摘要: [p]\[ ANIMATION ][/p][list][*][p]Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles[/p][/*][/list][p]\[ MISC ][/p][list][*][p]Fixed bot pathing issue in Retakes game mode[/p][/*][*][p]Fixed a rendering hang on DX11[/p][/*][*][p]Improv…
-
-- **Counter-Strike 2 Update**  
-  发布: 1793840047  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880481353  
-  摘要: [p]\[ GAMEPLAY ][/p][list][*][p]Bomb defusal in Retakes mode will now instantly finish when there is sufficient time remaining in the round and no active utility remains to prevent the defuse.[/p][/*][*][p]Reduced freeze time and round restart delay in Retakes mode.[/p][/*][*][p]…
 
 - **Palworld Side by Side update launches December 15**  
   发布: 1796372348  
