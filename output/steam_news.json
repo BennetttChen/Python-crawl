@@ -1,6 +1,24 @@
 [
   {
     "appid": 570,
+    "title": "Valve добавила в Dota 2 нового героя Bex & Bogg - дуэт ведьмы и пожирателя миров",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137112196",
+    "author": "",
+    "published": "1796856041",
+    "summary": "<img src=\"https://i.playground.ru/e/VPER7qZAdtpef6JaCazyVQ.jpeg\"/>\n              <br />\n                                                                                <p>В Dota 2 появился новый герой Bex & Bogg. Анонс опубликован на официальном сайте игры. По лору, Бекс — младшая ведьма второго ранга, которой все запрещали призывать Богг-Шуггота, пожирателя миров. Тот казался очень вежливым, когд",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 570,
+    "title": "NEW HERO: BEX & BOGG",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112094",
+    "author": "krAnk0r",
+    "published": "1796854132",
+    "summary": "[url=https://www.dota2.com/bex][img]{STEAM_CLAN_LOC_IMAGE}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png[/img][/url]\nHer whole life, everyone's told Bex (junior witch second class) not to summon Bogg Shuggoth (the World Devourer) into our world, even though he always seemed really nice when he whispered to her in the dark to summon him into our world. Well, it turns out Bex was right and ev",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 570,
     "title": "Dota 2 Update - 12/7/2026",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589435",
     "author": "Vatyx",
@@ -51,24 +69,6 @@
     "author": "editor@pcgamesn.com",
     "published": "1795090090",
     "summary": "<img width=\"900\" height=\"507\" src=\"https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/dota-2-7-42-patch-notes-valve-moba-new-update-steam.jpg\"/><p>Valve's new Dota 2 7.42 patch notes are here, with major progression changes to speed up the late game, and a bunch of fresh hero abilities.</p>\n<p>Read the full story on PCGamesN: <a href=\"https://www.pcgamesn.com/dota-2/7-42-patch-notes\">Dota ",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 570,
-    "title": "В Dota 2 вышел патч 7.42 - глобальные изменения механик, экономики и ландшафта",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110426096",
-    "author": "",
-    "published": "1795036721",
-    "summary": "<img src=\"https://i.playground.ru/e/OUjxR7VilyyI_Z-NvmPUKw.png\"/>\n              <br />\n                                                                                <p>Valve выпустила обновление 7.42 для Dota 2 — одно из самых масштабных за последнее время. Патч затрагивает почти все аспекты игры: от базовых характеристик героев и экономики до нейтральных крипов, предметов и ландшафта карты. Пол",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 570,
-    "title": "7.42 Gameplay Update",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425804",
-    "author": "flynnch",
-    "published": "1795032046",
-    "summary": "[img]{STEAM_CLAN_LOC_IMAGE}/3703047/adf1013ad1d68cac20ef37fe8bdb5282c3d9c245.png[/img]\n\n[p]Patch 7.42 is out now and you can check out the patch notes [url=\"https://www.dota2.com/patches/7.42\"]here[/url].\n\nIn addition, we've made the following improvements and bug fixes:\n[list]\n[*] Added functionality to bind hotkeys for individual abilities on Invoker's Invoked Spells, Largo's songs, and Kez's Sa",
     "source": "Steam News API"
   },
   {
@@ -145,6 +145,15 @@
   },
   {
     "appid": 1623730,
+    "title": "Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380",
+    "author": "",
+    "published": "1796887778",
+    "summary": "<img src=\"https://i.playground.ru/e/assudvubam-_5_C6rToGUQ.webp\"/>\n              <br />\n                                                                                <p>Palworld завершает 2026 год без номинаций на главные игровые премии. После публикации списка претендентов на The Game Awards стало ясно, что проект Pocketpair не поборется за награды и на этой церемонии. Ранее игра также осталась",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 1623730,
     "title": "Palworld Side by Side update launches December 15",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
     "author": "",
@@ -204,15 +213,6 @@
     "author": "",
     "published": "1795082079",
     "summary": "<img src=\"https://i.playground.ru/e/HH6g4GJIwgseEoHYQB2vTQ.png\"/>\n              <br />\n                                                                                <p>Разработчики из Pocketpair решили отметить выход GTA 6 необычным корпоративным мероприятием. Компания объявила этот день собственным праздником, организовав в офисе вечеринку для сотрудников, которые захотели присоединиться к торж",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 1623730,
-    "title": "Pocketpair решила не конкурировать с GTA 6 за внимание игроков - новости о будущем Palworld подождут",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110423022",
-    "author": "",
-    "published": "1794985054",
-    "summary": "<img src=\"https://i.playground.ru/e/Dx1njcc1ZDDmCDtEbGFyxw.jpeg\"/>\n              <br />\n                                                                                <p>Pocketpair пока не спешит раскрывать подробности следующих обновлений Palworld и Palfarm. Причина, по словам руководителя отдела коммуникаций и издательской деятельности студии Джона Бакли, довольно проста: накануне выхода Grand ",
     "source": "Steam News API"
   }
 ]

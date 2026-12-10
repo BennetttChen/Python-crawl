@@ -1,5 +1,17 @@
 # Steam News
 
+- **Valve добавила в Dota 2 нового героя Bex & Bogg - дуэт ведьмы и пожирателя миров**  
+  发布: 1796856041  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137112196  
+  摘要: <img src="https://i.playground.ru/e/VPER7qZAdtpef6JaCazyVQ.jpeg"/>               <br />                                                                                 <p>В Dota 2 появился новый герой Bex & Bogg. Анонс опубликован на официальном сайте игры. По лору, Бекс — младша…
+
+- **NEW HERO: BEX & BOGG**  
+  发布: 1796854132  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112094  
+  摘要: [url=https://www.dota2.com/bex][img]{STEAM_CLAN_LOC_IMAGE}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png[/img][/url] Her whole life, everyone's told Bex (junior witch second class) not to summon Bogg Shuggoth (the World Devourer) into our world, even though he always seeme…
+
 - **Dota 2 Update - 12/7/2026**  
   发布: 1796687563  
   来源: Steam News API  
@@ -35,18 +47,6 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849827110428213  
   摘要: <img width="900" height="507" src="https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/dota-2-7-42-patch-notes-valve-moba-new-update-steam.jpg"/><p>Valve's new Dota 2 7.42 patch notes are here, with major progression changes to speed up the late game, and a bunch of fresh …
-
-- **В Dota 2 вышел патч 7.42 - глобальные изменения механик, экономики и ландшафта**  
-  发布: 1795036721  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110426096  
-  摘要: <img src="https://i.playground.ru/e/OUjxR7VilyyI_Z-NvmPUKw.png"/>               <br />                                                                                 <p>Valve выпустила обновление 7.42 для Dota 2 — одно из самых масштабных за последнее время. Патч затрагивает поч…
-
-- **7.42 Gameplay Update**  
-  发布: 1795032046  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425804  
-  摘要: [img]{STEAM_CLAN_LOC_IMAGE}/3703047/adf1013ad1d68cac20ef37fe8bdb5282c3d9c245.png[/img]  [p]Patch 7.42 is out now and you can check out the patch notes [url="https://www.dota2.com/patches/7.42"]here[/url].  In addition, we've made the following improvements and bug fixes: [list] […
 
 - **Playoffs at the PGL Singapore Major**  
   发布: 1796750502  
@@ -96,6 +96,12 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746  
   摘要: [p]\[ ANIMATION ][/p][list][*][p]Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles[/p][/*][/list][p]\[ MISC ][/p][list][*][p]Fixed bot pathing issue in Retakes game mode[/p][/*][*][p]Fixed a rendering hang on DX11[/p][/*][*][p]Improv…
 
+- **Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards**  
+  发布: 1796887778  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380  
+  摘要: <img src="https://i.playground.ru/e/assudvubam-_5_C6rToGUQ.webp"/>               <br />                                                                                 <p>Palworld завершает 2026 год без номинаций на главные игровые премии. После публикации списка претендентов на …
+
 - **Palworld Side by Side update launches December 15**  
   发布: 1796372348  
   来源: Steam News API  
@@ -137,9 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110427762  
   摘要: <img src="https://i.playground.ru/e/HH6g4GJIwgseEoHYQB2vTQ.png"/>               <br />                                                                                 <p>Разработчики из Pocketpair решили отметить выход GTA 6 необычным корпоративным мероприятием. Компания объявила…
-
-- **Pocketpair решила не конкурировать с GTA 6 за внимание игроков - новости о будущем Palworld подождут**  
-  发布: 1794985054  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110423022  
-  摘要: <img src="https://i.playground.ru/e/Dx1njcc1ZDDmCDtEbGFyxw.jpeg"/>               <br />                                                                                 <p>Pocketpair пока не спешит раскрывать подробности следующих обновлений Palworld и Palfarm. Причина, по словам …
