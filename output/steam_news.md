@@ -96,6 +96,18 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746  
   摘要: [p]\[ ANIMATION ][/p][list][*][p]Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles[/p][/*][/list][p]\[ MISC ][/p][list][*][p]Fixed bot pathing issue in Retakes game mode[/p][/*][*][p]Fixed a rendering hang on DX11[/p][/*][*][p]Improv…
 
+- **Palworld стала временно бесплатной в Steam до 15 декабря в честь выхода обновления v1.1**  
+  发布: 1796930930  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116000  
+  摘要: <img src="https://i.playground.ru/e/OjwIkNwyGtBqSa9Nmr-hhA.png"/>               <br />                                                                                 <p>Разработчики Palworld объявили о временной бесплатной игре в Steam. Попробовать проект можно с сегодняшнего дн…
+
+- **Play Palworld for Free This Weekend on Steam!**  
+  发布: 1796925677  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115638  
+  摘要: [p]Hey, Pal Tamers![/p][p][/p][p]The Steam Free Weekend is here! You can play the full game for free until December 14 at 10 AM PST.[/p][p][/p][p]If you've been wanting to try Palworld, now's your chance! And for those already playing, why not invite a few friends who haven't tri…
+
 - **Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards**  
   发布: 1796887778  
   来源: Steam News API  
@@ -131,15 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986596  
   摘要: [p][img src="{STEAM_CLAN_IMAGE}/40671762/3dad2663273efb0eab959d283c2fe678fdd43816.png"][/img]The Palworld × Dune: Awakening Steam Bundle is now available!  Explore a world filled with mysterious Pals in Palworld, or fight to survive on the harsh desert planet of Arrakis in Dune: …
-
-- **Please Nominate Palworld for the "Just 5 More Minutes" Award — Steam Awards 2026**  
-  发布: 1795456893  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110442979  
-  摘要: [p][/p][p]Hello, everyone![/p][p]Nominations for the Steam Awards 2026 are now open![/p][p][/p][p]In 2026, Palworld finally reached its full release![/p][p]Have you ever found yourself thinking something like this while playing Palworld?[/p][p][/p][p][b]"Just five more minutes of…
-
-- **Pocketpair устроила офисный праздник в честь выхода GTA 6 с суши и игровыми консолями**  
-  发布: 1795082079  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110427762  
-  摘要: <img src="https://i.playground.ru/e/HH6g4GJIwgseEoHYQB2vTQ.png"/>               <br />                                                                                 <p>Разработчики из Pocketpair решили отметить выход GTA 6 необычным корпоративным мероприятием. Компания объявила…
