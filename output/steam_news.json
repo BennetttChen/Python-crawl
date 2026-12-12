@@ -73,6 +73,15 @@
   },
   {
     "appid": 730,
+    "title": "Разработчик воссоздал Counter-Strike 2 и достиг почти 945 000 FPS на одной видеокарте NVIDIA RTX PRO 6000",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123072",
+    "author": "",
+    "published": "1797076969",
+    "summary": "<img src=\"https://i.playground.ru/e/0dC_u1wMNRc1scw8AnC4ZQ.jpeg\"/>\n              <br />\n                                                                                <p>Разработчик Эллиот Арледж (Elliot Arledge) представил независимо созданную версию Counter-Strike 2, способную демонстрировать производительность почти в миллион кадров в секунду на одной видеокарте NVIDIA. Однако речь идёт не о ч",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 730,
     "title": "Playoffs at the PGL Singapore Major",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272",
     "author": "COMPLEX",
@@ -135,12 +144,12 @@
     "source": "Steam News API"
   },
   {
-    "appid": 730,
-    "title": "Counter-Strike 2 Update",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746",
-    "author": "Vitaliy",
-    "published": "1794438200",
-    "summary": "[p]\\[ ANIMATION ][/p][list][*][p]Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles[/p][/*][/list][p]\\[ MISC ][/p][list][*][p]Fixed bot pathing issue in Retakes game mode[/p][/*][*][p]Fixed a rendering hang on DX11[/p][/*][*][p]Improved avx / avx512 instruction set detection[/p][/*][*][p]Miscellaneous stability and performance improvements[/p][/*][/lis",
+    "appid": 1623730,
+    "title": "Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123556",
+    "author": "",
+    "published": "1797090752",
+    "summary": "<img src=\"https://i.playground.ru/e/wPLxiIAea0OfkRr98tlLtw.jpeg\"/>\n              <br />\n                                                                                <p>Pocketpair представила новый трейлер крупного обновления 1.1 для Palworld под названием Side by Side. Главной особенностью показанного ролика стала возможность вербовать боссов башен, которые раньше выступали исключительно в роли",
     "source": "Steam News API"
   },
   {
@@ -204,15 +213,6 @@
     "author": "",
     "published": "1796149174",
     "summary": "<img src=\"https://i.playground.ru/e/rS3u5c8ehQXgEz4SKhHKzA.jpeg\"/>\n              <br />\n                                                                                <p>Выживач с коллекционированием существ Palworld от студии Pocketpair продолжает уверенно удерживать любовь игроков спустя несколько месяцев после полноценного релиза. На странице проекта в Steam показатель недавних пользовательски",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 1623730,
-    "title": "Palworld × Dune: Awakening Steam Bundle Is Out Now!",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986596",
-    "author": "pocketpair_admin",
-    "published": "1795716037",
-    "summary": "[p][img src=\"{STEAM_CLAN_IMAGE}/40671762/3dad2663273efb0eab959d283c2fe678fdd43816.png\"][/img]The Palworld × Dune: Awakening Steam Bundle is now available!\n\nExplore a world filled with mysterious Pals in Palworld, or fight to survive on the harsh desert planet of Arrakis in Dune: Awakening.\n\nWith Palworld's v1.1 Side by Side update coming this winter and Dune: Awakening's free Blood and Ice expansi",
     "source": "Steam News API"
   }
 ]

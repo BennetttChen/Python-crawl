@@ -48,6 +48,12 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849827110428213  
   摘要: <img width="900" height="507" src="https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/dota-2-7-42-patch-notes-valve-moba-new-update-steam.jpg"/><p>Valve's new Dota 2 7.42 patch notes are here, with major progression changes to speed up the late game, and a bunch of fresh …
 
+- **Разработчик воссоздал Counter-Strike 2 и достиг почти 945 000 FPS на одной видеокарте NVIDIA RTX PRO 6000**  
+  发布: 1797076969  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123072  
+  摘要: <img src="https://i.playground.ru/e/0dC_u1wMNRc1scw8AnC4ZQ.jpeg"/>               <br />                                                                                 <p>Разработчик Эллиот Арледж (Elliot Arledge) представил независимо созданную версию Counter-Strike 2, способную…
+
 - **Playoffs at the PGL Singapore Major**  
   发布: 1796750502  
   来源: Steam News API  
@@ -90,11 +96,11 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973  
   摘要: [video webm="https://clan.fastly.steamstatic.com/images/3381077/cbaf2e646b6b20b7c1c1c27d30e76732fbe60b26.webm" mp4="https://clan.fastly.steamstatic.com/images/3381077/dec767ae6d99eb5782d0975a4627a51ca7f7931b.mp4" poster="https://clan.fastly.steamstatic.com/images/3381077/8e96d2f4…
 
-- **Counter-Strike 2 Update**  
-  发布: 1794438200  
+- **Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками**  
+  发布: 1797090752  
   来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180746  
-  摘要: [p]\[ ANIMATION ][/p][list][*][p]Fixed some cases of popping and glitching when switching weapons and reloading at extreme angles[/p][/*][/list][p]\[ MISC ][/p][list][*][p]Fixed bot pathing issue in Retakes game mode[/p][/*][*][p]Fixed a rendering hang on DX11[/p][/*][*][p]Improv…
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123556  
+  摘要: <img src="https://i.playground.ru/e/wPLxiIAea0OfkRr98tlLtw.jpeg"/>               <br />                                                                                 <p>Pocketpair представила новый трейлер крупного обновления 1.1 для Palworld под названием Side by Side. Главной…
 
 - **Palworld стала временно бесплатной в Steam до 15 декабря в честь выхода обновления v1.1**  
   发布: 1796930930  
@@ -137,9 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004649  
   摘要: <img src="https://i.playground.ru/e/rS3u5c8ehQXgEz4SKhHKzA.jpeg"/>               <br />                                                                                 <p>Выживач с коллекционированием существ Palworld от студии Pocketpair продолжает уверенно удерживать любовь игр…
-
-- **Palworld × Dune: Awakening Steam Bundle Is Out Now!**  
-  发布: 1795716037  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986596  
-  摘要: [p][img src="{STEAM_CLAN_IMAGE}/40671762/3dad2663273efb0eab959d283c2fe678fdd43816.png"][/img]The Palworld × Dune: Awakening Steam Bundle is now available!  Explore a world filled with mysterious Pals in Palworld, or fight to survive on the harsh desert planet of Arrakis in Dune: …

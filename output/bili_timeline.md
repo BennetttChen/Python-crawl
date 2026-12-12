@@ -1,23 +1,5 @@
 # Bilibili PGC Timeline
 
-- **牧神记**  
-  发布: 11:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss45969  
-  摘要: 11:00
-
-- **好奇心俱乐部（ Question Club）**  
-  发布: 17:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss324706  
-  摘要: 17:00
-
-- **好奇心俱乐部（ Question Club）中文配音**  
-  发布: 17:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss324710  
-  摘要: 17:00
-
 - **苏东坡与杭州的故事**  
   发布: 10:00  
   来源: Bilibili Timeline (legacy)  
@@ -119,3 +101,21 @@
   来源: Bilibili Timeline (legacy)  
   链接: https://www.bilibili.com/bangumi/play/ss33415  
   摘要: 19:30
+
+- **新米奇妙妙屋 第一季**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374576  
+  摘要: 10:00
+
+- **新米奇妙妙屋 第一季 中文配音**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374583  
+  摘要: 10:00
+
+- **牧神记**  
+  发布: 11:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss45969  
+  摘要: 11:00
