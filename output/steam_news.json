@@ -73,6 +73,15 @@
   },
   {
     "appid": 730,
+    "title": "The PGL Singapore Major Grand Finals",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
+    "author": "COMPLEX",
+    "published": "1797102140",
+    "summary": "[img]{STEAM_CLAN_LOC_IMAGE}/3381077/fc872e428a2ea89432ed86e31b273e76dc645048.png[/img]\nTwo teams remain and the Grand Finals of the PGL Singapore Major are set!\n\nFURIA have advanced to their second consecutive Major Grand Finals by defeating Team Spirit 2-1 in the Quarterfinals and The One 2-0 in the Semifinals. In the Semifinals, FURIA were dominant on Cache, winning 13:2, and booked their ticket",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 730,
     "title": "Разработчик воссоздал Counter-Strike 2 и достиг почти 945 000 FPS на одной видеокарте NVIDIA RTX PRO 6000",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123072",
     "author": "",
@@ -132,15 +141,6 @@
     "author": "Mr. Mario Kart",
     "published": "1794958807",
     "summary": "[ SINGAPORE 2026 MAJOR ][list]\n[*] The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\n[*] Purchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the Pick'Em Challenge. Additionally, you will show up on the Active P",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 730,
-    "title": "The Cobbled Road to Singapore",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973",
-    "author": "Gautam",
-    "published": "1794958720",
-    "summary": "[video webm=\"https://clan.fastly.steamstatic.com/images/3381077/cbaf2e646b6b20b7c1c1c27d30e76732fbe60b26.webm\" mp4=\"https://clan.fastly.steamstatic.com/images/3381077/dec767ae6d99eb5782d0975a4627a51ca7f7931b.mp4\" poster=\"https://clan.fastly.steamstatic.com/images/3381077/8e96d2f497ad35d8e7919ee24cfc3c97ebde0dff.png\" autoplay=\"true\" controls=\"false\"][/video]\n\nToday's update features the return of a",
     "source": "Steam News API"
   },
   {

@@ -48,6 +48,12 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849827110428213  
   摘要: <img width="900" height="507" src="https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/dota-2-7-42-patch-notes-valve-moba-new-update-steam.jpg"/><p>Valve's new Dota 2 7.42 patch notes are here, with major progression changes to speed up the late game, and a bunch of fresh …
 
+- **The PGL Singapore Major Grand Finals**  
+  发布: 1797102140  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967  
+  摘要: [img]{STEAM_CLAN_LOC_IMAGE}/3381077/fc872e428a2ea89432ed86e31b273e76dc645048.png[/img] Two teams remain and the Grand Finals of the PGL Singapore Major are set!  FURIA have advanced to their second consecutive Major Grand Finals by defeating Team Spirit 2-1 in the Quarterfinals a…
+
 - **Разработчик воссоздал Counter-Strike 2 и достиг почти 945 000 FPS на одной видеокарте NVIDIA RTX PRO 6000**  
   发布: 1797076969  
   来源: Steam News API  
@@ -89,12 +95,6 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976  
   摘要: [ SINGAPORE 2026 MAJOR ][list] [*] The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more. [*] Purchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you…
-
-- **The Cobbled Road to Singapore**  
-  发布: 1794958720  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421973  
-  摘要: [video webm="https://clan.fastly.steamstatic.com/images/3381077/cbaf2e646b6b20b7c1c1c27d30e76732fbe60b26.webm" mp4="https://clan.fastly.steamstatic.com/images/3381077/dec767ae6d99eb5782d0975a4627a51ca7f7931b.mp4" poster="https://clan.fastly.steamstatic.com/images/3381077/8e96d2f4…
 
 - **Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками**  
   发布: 1797090752  
