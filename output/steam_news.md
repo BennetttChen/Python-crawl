@@ -96,6 +96,30 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976  
   摘要: [ SINGAPORE 2026 MAJOR ][list] [*] The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more. [*] Purchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you…
 
+- **Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'**  
+  发布: 1797333041  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137133102  
+  摘要: <img src="https://cdn.mos.cms.futurecdn.net/24r4BTYCLdGxDczr9WaHk7-1920-80.png"/><br><br>                 <a href="https://www.pcgamer.com/palworld/">Palworld</a>'s first major update since 1.0 has arrived. Developer Pocketpair warned in August that it wouldn't spend a year makin…
+
+- **Palworld: Side by Side free expansion is out now**  
+  发布: 1797323835  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851729137132439  
+  摘要: Palworld: Side by Side (version 1.1) is now available for the open-world survival crafting and monster-collecting game.<p><img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/203637331id30418gol.webp" alt /></p><p>Read the full article here: https://www.gamingo…
+
+- **Palworld получила первое крупное обновление после релиза - теперь можно приручить боссов башен и многое другое**  
+  发布: 1797322613  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137132354  
+  摘要: <img src="https://i.playground.ru/e/3z2NWajwhaWxENTT1wSE3g.jpeg"/>               <br />                                                                                 <p>Pocketpair выпустила обновление v1.1 SIDE BY SIDE для Palworld — первое крупное обновление с момента полноцен…
+
+- **Palworld: Side by Side Is Out Now**  
+  发布: 1797303864  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131696  
+  摘要: [p][img src="{STEAM_CLAN_IMAGE}/40671762/7d3735de88dd9d1285e6e9dcb0d10b8432606036.png"][/img]Pal Tamers!  Today, we are excited to release Palworld v1.1: SIDE BY SIDE, our first major update since the full release of Palworld!  We are not raising the level cap in this update. Ins…
+
 - **Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками**  
   发布: 1797090752  
   来源: Steam News API  
@@ -119,27 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380  
   摘要: <img src="https://i.playground.ru/e/assudvubam-_5_C6rToGUQ.webp"/>               <br />                                                                                 <p>Palworld завершает 2026 год без номинаций на главные игровые премии. После публикации списка претендентов на …
-
-- **Palworld Side by Side update launches December 15**  
-  发布: 1796372348  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920  
-  摘要: Palworld: Side by Side, the version 1.1 update for the open-world survival crafting and monster-collecting game Palworld, will launch on December 15, 2026.<p><img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/1155598102id30336gol.webp" alt /></p><p>Read the f…
-
-- **Palworld получит обновление Side by Side 15 декабря - игроки смогут завербовать боссов башен**  
-  发布: 1796366405  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567576633  
-  摘要: <img src="https://i.playground.ru/e/zl04lvdLY3wbhlwZ0IHduw.jpeg"/>               <br />                                                                                 <p>Pocketpair объявила дату выхода крупного обновления 1.1 для Palworld. Апдейт под названием Side by Side стане…
-
-- **Palworld: Side by Side Arrives December 15!**  
-  发布: 1796346027  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575831  
-  摘要: [p]Pal Tamers![/p][p][/p][p]Palworld's upcoming v1.1 update, Side by Side, is coming on December 15![/p][p]Among the new additions coming with this update, you'll finally be able to recruit the tower bosses as allies![/p][p]We've released a new update announcement trailer featuri…
-
-- **Palworld покорила новую вершину в Steam: 99% положительных оценок в 14 тысячах свежих обзоров**  
-  发布: 1796149174  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004649  
-  摘要: <img src="https://i.playground.ru/e/rS3u5c8ehQXgEz4SKhHKzA.jpeg"/>               <br />                                                                                 <p>Выживач с коллекционированием существ Palworld от студии Pocketpair продолжает уверенно удерживать любовь игр…
