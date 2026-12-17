@@ -48,6 +48,18 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849827110428213  
   摘要: <img width="900" height="507" src="https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/dota-2-7-42-patch-notes-valve-moba-new-update-steam.jpg"/><p>Valve's new Dota 2 7.42 patch notes are here, with major progression changes to speed up the late game, and a bunch of fresh …
 
+- **Counter-Strike 2 Update**  
+  发布: 1797462593  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828  
+  摘要: [p]\[ SINGAPORE 2026 MAJOR ][/p][list][*][p]Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA![/p][/*][*][p]All stickers in the Major Shop are now on sale.[/p][/*][/list][p]\[ MAPS ][/p][p]Cache[/p][list][*][p]Fixed a pixel ga…
+
+- **FURIA, Champions of Singapore**  
+  发布: 1797462574  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825  
+  摘要: [img]{STEAM_CLAN_LOC_IMAGE}/3381077/12a435309a64d041ae1f50c80b5485f6553342fc.jpg[/img] For the second consecutive Major, FURIA reached the Major Grand Finals in strong form, finishing undefeated in Stage III. And this time, facing Natus Vincere, they would finish the job and capt…
+
 - **The PGL Singapore Major Grand Finals**  
   发布: 1797102140  
   来源: Steam News API  
@@ -83,18 +95,6 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557  
   摘要: [p]\[ MAPS ][/p][p]Cobblestone[/p][list][*][p]Fixed some walkable ledges in long A[/p][/*][*][p]Fixed map issue that was loading an empty skybox[/p][/*][*][p]Fixed an audio blocker issue by mid/A[/p][/*][*][p]Added a grenade clip to assault van bumper[/p][/*][*][p]Fixed various g…
-
-- **Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2**  
-  发布: 1794986269  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110423066  
-  摘要: <img src="https://i.playground.ru/e/CJIKk7Gkn5_GJqIKfSqpMw.jpeg"/>               <br />                                                                                 <p>Студия Valve представила короткий тизер, намекающий на скорое возвращение легендарной карты Cobblestone в Cou…
-
-- **Counter-Strike 2 Update**  
-  发布: 1794958807  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976  
-  摘要: [ SINGAPORE 2026 MAJOR ][list] [*] The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more. [*] Purchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you…
 
 - **Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'**  
   发布: 1797333041  

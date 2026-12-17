@@ -73,6 +73,24 @@
   },
   {
     "appid": 730,
+    "title": "Counter-Strike 2 Update",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
+    "author": "Vitaliy",
+    "published": "1797462593",
+    "summary": "[p]\\[ SINGAPORE 2026 MAJOR ][/p][list][*][p]Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA![/p][/*][*][p]All stickers in the Major Shop are now on sale.[/p][/*][/list][p]\\[ MAPS ][/p][p]Cache[/p][list][*][p]Fixed a pixel gap on ammo crates in Bombsite A[/p][/*][/list][p]Mirage:[/p][list][*][p]Fixed a pixel gap and bullet penetration in Bombs",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 730,
+    "title": "FURIA, Champions of Singapore",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825",
+    "author": "Gautam",
+    "published": "1797462574",
+    "summary": "[img]{STEAM_CLAN_LOC_IMAGE}/3381077/12a435309a64d041ae1f50c80b5485f6553342fc.jpg[/img]\nFor the second consecutive Major, FURIA reached the Major Grand Finals in strong form, finishing undefeated in Stage III. And this time, facing Natus Vincere, they would finish the job and capture the organization's first Major Championship.\n\nFURIA would take the first two maps in the best of five series, winnin",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 730,
     "title": "The PGL Singapore Major Grand Finals",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
     "author": "COMPLEX",
@@ -123,24 +141,6 @@
     "author": "Vitaliy",
     "published": "1795049879",
     "summary": "[p]\\[ MAPS ][/p][p]Cobblestone[/p][list][*][p]Fixed some walkable ledges in long A[/p][/*][*][p]Fixed map issue that was loading an empty skybox[/p][/*][*][p]Fixed an audio blocker issue by mid/A[/p][/*][*][p]Added a grenade clip to assault van bumper[/p][/*][*][p]Fixed various gaps in the world[/p][/*][/list][p]Inferno[/p][list][*][p]Fixed grenade and Molotov exploit spot from church to dark on b",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 730,
-    "title": "Valve опубликовала тизер зимней версии карты Cobblestone для Counter-Strike 2",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110423066",
-    "author": "",
-    "published": "1794986269",
-    "summary": "<img src=\"https://i.playground.ru/e/CJIKk7Gkn5_GJqIKfSqpMw.jpeg\"/>\n              <br />\n                                                                                <p>Студия Valve представила короткий тизер, намекающий на скорое возвращение легендарной карты Cobblestone в Counter-Strike 2. Судя по ролику, локацию переработали в зимней стилистике, однако точная дата выхода и её статус в соревно",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 730,
-    "title": "Counter-Strike 2 Update",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110421976",
-    "author": "Mr. Mario Kart",
-    "published": "1794958807",
-    "summary": "[ SINGAPORE 2026 MAJOR ][list]\n[*] The PGL Singapore 2026 Major Hub is now available. Visit the hub to purchase tournament items, play the Pick'Em Challenge, and more.\n[*] Purchase a Singapore 2026 Viewer Pass to receive an upgradable Singapore 2026 Coin. With an active pass, you can upgrade your coin and earn rewards by playing the Pick'Em Challenge. Additionally, you will show up on the Active P",
     "source": "Steam News API"
   },
   {
