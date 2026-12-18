@@ -96,6 +96,18 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557  
   摘要: [p]\[ MAPS ][/p][p]Cobblestone[/p][list][*][p]Fixed some walkable ledges in long A[/p][/*][*][p]Fixed map issue that was loading an empty skybox[/p][/*][*][p]Fixed an audio blocker issue by mid/A[/p][/*][*][p]Added a grenade clip to assault van bumper[/p][/*][*][p]Fixed various g…
 
+- **Palworld Is 30% OFF in the Steam Winter Sale!**  
+  发布: 1797530954  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732475  
+  摘要: [p][img src="{STEAM_CLAN_IMAGE}/40671762/47620c6154f83c96a4e3a90b1c63127ed1ad657a.png"][/img][/p][p]Pal Tamers! The Steam Winter Sale is here! [/p][p]Palworld is now 30% OFF until January 4, 2027, at 10 AM PST![/p][h3][dynamiclink href="https://store.steampowered.com/app/1623730/…
+
+- **Palworld Nominated for Two Steam Awards! Cast Your Votes!**  
+  发布: 1797530435  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731254  
+  摘要: [p][img src="{STEAM_CLAN_IMAGE}/40671762/c77ace98fcafc5ab5becf38473b96de234652fbe.png"][/img][/p][p]Pal Tamers![/p][p]Thanks to your support, Palworld has been nominated in two categories at the 2026 Steam Awards![/p][p][/p][p][b]- Just Five More Minutes Award[/b][/p][p][b]- Best…
+
 - **Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'**  
   发布: 1797333041  
   来源: Steam News API  
@@ -131,15 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116000  
   摘要: <img src="https://i.playground.ru/e/OjwIkNwyGtBqSa9Nmr-hhA.png"/>               <br />                                                                                 <p>Разработчики Palworld объявили о временной бесплатной игре в Steam. Попробовать проект можно с сегодняшнего дн…
-
-- **Play Palworld for Free This Weekend on Steam!**  
-  发布: 1796925677  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115638  
-  摘要: [p]Hey, Pal Tamers![/p][p][/p][p]The Steam Free Weekend is here! You can play the full game for free until December 14 at 10 AM PST.[/p][p][/p][p]If you've been wanting to try Palworld, now's your chance! And for those already playing, why not invite a few friends who haven't tri…
-
-- **Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards**  
-  发布: 1796887778  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380  
-  摘要: <img src="https://i.playground.ru/e/assudvubam-_5_C6rToGUQ.webp"/>               <br />                                                                                 <p>Palworld завершает 2026 год без номинаций на главные игровые премии. После публикации списка претендентов на …
