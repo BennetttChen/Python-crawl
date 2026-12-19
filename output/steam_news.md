@@ -96,6 +96,18 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557  
   摘要: [p]\[ MAPS ][/p][p]Cobblestone[/p][list][*][p]Fixed some walkable ledges in long A[/p][/*][*][p]Fixed map issue that was loading an empty skybox[/p][/*][*][p]Fixed an audio blocker issue by mid/A[/p][/*][*][p]Added a grenade clip to assault van bumper[/p][/*][*][p]Fixed various g…
 
+- **'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover**  
+  发布: 1797617417  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463738516  
+  摘要: <img src="https://cdn.mos.cms.futurecdn.net/ZrV4Hm6F2BXLbVX54J3eTh-1920-80.jpg"/><br><br>                 This is a strange one: Just a few days after <a href="https://www.pcgamer.com/palworld/" target="_blank">Palworld</a> launched on the Epic Games Store, and literally hours be…
+
+- **Epic Games удалила Palworld из своего магазина и отменила коллаборацию с Fortnite**  
+  发布: 1797585045  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463736102  
+  摘要: <img src="https://i.playground.ru/e/xkYxhZ4fn2Shsiw0YxSRag.png"/>               <br />                                                                                 <p>Epic Games Store сообщила, что не сможет выдать обещанный костюм Depresso для Fortnite, и удалила Palworld из …
+
 - **Palworld Is 30% OFF in the Steam Winter Sale!**  
   发布: 1797530954  
   来源: Steam News API  
@@ -131,15 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131696  
   摘要: [p][img src="{STEAM_CLAN_IMAGE}/40671762/7d3735de88dd9d1285e6e9dcb0d10b8432606036.png"][/img]Pal Tamers!  Today, we are excited to release Palworld v1.1: SIDE BY SIDE, our first major update since the full release of Palworld!  We are not raising the level cap in this update. Ins…
-
-- **Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками**  
-  发布: 1797090752  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123556  
-  摘要: <img src="https://i.playground.ru/e/wPLxiIAea0OfkRr98tlLtw.jpeg"/>               <br />                                                                                 <p>Pocketpair представила новый трейлер крупного обновления 1.1 для Palworld под названием Side by Side. Главной…
-
-- **Palworld стала временно бесплатной в Steam до 15 декабря в честь выхода обновления v1.1**  
-  发布: 1796930930  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116000  
-  摘要: <img src="https://i.playground.ru/e/OjwIkNwyGtBqSa9Nmr-hhA.png"/>               <br />                                                                                 <p>Разработчики Palworld объявили о временной бесплатной игре в Steam. Попробовать проект можно с сегодняшнего дн…
