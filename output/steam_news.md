@@ -96,6 +96,12 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557  
   摘要: [p]\[ MAPS ][/p][p]Cobblestone[/p][list][*][p]Fixed some walkable ledges in long A[/p][/*][*][p]Fixed map issue that was loading an empty skybox[/p][/*][*][p]Fixed an audio blocker issue by mid/A[/p][/*][*][p]Added a grenade clip to assault van bumper[/p][/*][*][p]Fixed various g…
 
+- **v1.1.1: Bug fixes**  
+  发布: 1797833145  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746461  
+  摘要: [p]Palworld version v1.1.1 has been released![/p][p]＝＝＝[/p][p]▼Bug Fixes[/p][p]・Fixed an issue where ceilings, floors, and walls were missing in some dungeons on Sakurajima.[/p][p]・Fixed an issue where players could not place Fake Gold Bars, Schematics, or various Sphere Models o…
+
 - **'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover**  
   发布: 1797617417  
   来源: Steam News API  
@@ -137,9 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137132354  
   摘要: <img src="https://i.playground.ru/e/3z2NWajwhaWxENTT1wSE3g.jpeg"/>               <br />                                                                                 <p>Pocketpair выпустила обновление v1.1 SIDE BY SIDE для Palworld — первое крупное обновление с момента полноцен…
-
-- **Palworld: Side by Side Is Out Now**  
-  发布: 1797303864  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131696  
-  摘要: [p][img src="{STEAM_CLAN_IMAGE}/40671762/7d3735de88dd9d1285e6e9dcb0d10b8432606036.png"][/img]Pal Tamers!  Today, we are excited to release Palworld v1.1: SIDE BY SIDE, our first major update since the full release of Palworld!  We are not raising the level cap in this update. Ins…

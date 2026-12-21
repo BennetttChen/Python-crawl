@@ -145,6 +145,15 @@
   },
   {
     "appid": 1623730,
+    "title": "v1.1.1: Bug fixes",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746461",
+    "author": "pocketpair_admin",
+    "published": "1797833145",
+    "summary": "[p]Palworld version v1.1.1 has been released![/p][p]＝＝＝[/p][p]▼Bug Fixes[/p][p]・Fixed an issue where ceilings, floors, and walls were missing in some dungeons on Sakurajima.[/p][p]・Fixed an issue where players could not place Fake Gold Bars, Schematics, or various Sphere Models on tables while standing on the ground.[/p][p]・Fixed an issue where the Ancient Workbench, Ancient Material Synthesizer, ",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 1623730,
     "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463738516",
     "author": "Andy Chalk",
@@ -204,15 +213,6 @@
     "author": "",
     "published": "1797322613",
     "summary": "<img src=\"https://i.playground.ru/e/3z2NWajwhaWxENTT1wSE3g.jpeg\"/>\n              <br />\n                                                                                <p>Pocketpair выпустила обновление v1.1 SIDE BY SIDE для Palworld — первое крупное обновление с момента полноценного релиза игры. Разработчики решили не повышать максимальный уровень персонажей, а сосредоточились на новом контенте и",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 1623730,
-    "title": "Palworld: Side by Side Is Out Now",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131696",
-    "author": "pocketpair_admin",
-    "published": "1797303864",
-    "summary": "[p][img src=\"{STEAM_CLAN_IMAGE}/40671762/7d3735de88dd9d1285e6e9dcb0d10b8432606036.png\"][/img]Pal Tamers!\n\nToday, we are excited to release Palworld v1.1: SIDE BY SIDE, our first major update since the full release of Palworld!\n\nWe are not raising the level cap in this update. Instead, we’ve focused on adding things you’ve been asking us for and improving some of the things you do every day in Palw",
     "source": "Steam News API"
   }
 ]
