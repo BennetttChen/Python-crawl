@@ -96,6 +96,12 @@
   链接: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426557  
   摘要: [p]\[ MAPS ][/p][p]Cobblestone[/p][list][*][p]Fixed some walkable ledges in long A[/p][/*][*][p]Fixed map issue that was loading an empty skybox[/p][/*][*][p]Fixed an audio blocker issue by mid/A[/p][/*][*][p]Added a grenade clip to assault van bumper[/p][/*][*][p]Fixed various g…
 
+- **В Pocketpair признали, что фанатам Palworld уже мало обычных обновлений, и задумались о следующей крупной игре**  
+  发布: 1797900309  
+  来源: Steam News API  
+  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463749721  
+  摘要: <img src="https://i.playground.ru/e/fR3fOBLnvlSCV4WzCWuh3A.jpeg"/>               <br />                                                                                 <p>Директор по коммуникациям и издательству студии Pocketpair Джон Бакли рассказал о сложном выборе, перед котор…
+
 - **v1.1.1: Bug fixes**  
   发布: 1797833145  
   来源: Steam News API  
@@ -137,9 +143,3 @@
   来源: Steam News API  
   链接: https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851729137132439  
   摘要: Palworld: Side by Side (version 1.1) is now available for the open-world survival crafting and monster-collecting game.<p><img src="https://www.gamingonlinux.com/uploads/articles/tagline_images/203637331id30418gol.webp" alt /></p><p>Read the full article here: https://www.gamingo…
-
-- **Palworld получила первое крупное обновление после релиза - теперь можно приручить боссов башен и многое другое**  
-  发布: 1797322613  
-  来源: Steam News API  
-  链接: https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137132354  
-  摘要: <img src="https://i.playground.ru/e/3z2NWajwhaWxENTT1wSE3g.jpeg"/>               <br />                                                                                 <p>Pocketpair выпустила обновление v1.1 SIDE BY SIDE для Palworld — первое крупное обновление с момента полноцен…

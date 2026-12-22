@@ -145,6 +145,15 @@
   },
   {
     "appid": 1623730,
+    "title": "В Pocketpair признали, что фанатам Palworld уже мало обычных обновлений, и задумались о следующей крупной игре",
+    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463749721",
+    "author": "",
+    "published": "1797900309",
+    "summary": "<img src=\"https://i.playground.ru/e/fR3fOBLnvlSCV4WzCWuh3A.jpeg\"/>\n              <br />\n                                                                                <p>Директор по коммуникациям и издательству студии Pocketpair Джон Бакли рассказал о сложном выборе, перед которым оказалась команда после выхода крупных обновлений для Palworld. По его словам, у разработчиков накопилось огромное ко",
+    "source": "Steam News API"
+  },
+  {
+    "appid": 1623730,
     "title": "v1.1.1: Bug fixes",
     "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746461",
     "author": "pocketpair_admin",
@@ -204,15 +213,6 @@
     "author": "",
     "published": "1797323835",
     "summary": "Palworld: Side by Side (version 1.1) is now available for the open-world survival crafting and monster-collecting game.<p><img src=\"https://www.gamingonlinux.com/uploads/articles/tagline_images/203637331id30418gol.webp\" alt /></p><p>Read the full article here: https://www.gamingonlinux.com/2026/12/palworld-side-by-side-free-expansion-is-out-now/</p>",
-    "source": "Steam News API"
-  },
-  {
-    "appid": 1623730,
-    "title": "Palworld получила первое крупное обновление после релиза - теперь можно приручить боссов башен и многое другое",
-    "link": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137132354",
-    "author": "",
-    "published": "1797322613",
-    "summary": "<img src=\"https://i.playground.ru/e/3z2NWajwhaWxENTT1wSE3g.jpeg\"/>\n              <br />\n                                                                                <p>Pocketpair выпустила обновление v1.1 SIDE BY SIDE для Palworld — первое крупное обновление с момента полноценного релиза игры. Разработчики решили не повышать максимальный уровень персонажей, а сосредоточились на новом контенте и",
     "source": "Steam News API"
   }
 ]
