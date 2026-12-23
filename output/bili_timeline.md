@@ -12,18 +12,6 @@
   链接: https://www.bilibili.com/bangumi/play/ss374583  
   摘要: 10:00
 
-- **新米奇妙妙屋 第一季**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss374576  
-  摘要: 10:00
-
-- **新米奇妙妙屋 第一季 中文配音**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss374583  
-  摘要: 10:00
-
 - **小马宝莉友谊魔法特别篇 中文配音**  
   发布: 10:00  
   来源: Bilibili Timeline (legacy)  
@@ -119,3 +107,15 @@
   来源: Bilibili Timeline (legacy)  
   链接: https://www.bilibili.com/bangumi/play/ss374583  
   摘要: 10:00
+
+- **家有怪可爱之大侦探 第一季**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss396182  
+  摘要: 10:00
+
+- **牧神记**  
+  发布: 11:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss45969  
+  摘要: 11:00
