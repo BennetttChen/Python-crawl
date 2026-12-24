@@ -12,36 +12,6 @@
   链接: https://www.bilibili.com/bangumi/play/ss374583  
   摘要: 10:00
 
-- **小马宝莉友谊魔法特别篇 中文配音**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss396371  
-  摘要: 10:00
-
-- **第一序列 第二季**  
-  发布: 11:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss118958  
-  摘要: 11:00
-
-- **雪王来了！**  
-  发布: 11:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss283870  
-  摘要: 11:00
-
-- **新米奇妙妙屋 第一季**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss374576  
-  摘要: 10:00
-
-- **新米奇妙妙屋 第一季 中文配音**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss374583  
-  摘要: 10:00
-
 - **家有怪可爱之大侦探 第一季**  
   发布: 10:00  
   来源: Bilibili Timeline (legacy)  
@@ -119,3 +89,33 @@
   来源: Bilibili Timeline (legacy)  
   链接: https://www.bilibili.com/bangumi/play/ss45969  
   摘要: 11:00
+
+- **新米奇妙妙屋 第一季**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374576  
+  摘要: 10:00
+
+- **新米奇妙妙屋 第一季 中文配音**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374583  
+  摘要: 10:00
+
+- **变形金刚：领袖之证 第二季 中文配音**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss6180  
+  摘要: 10:00
+
+- **新米奇妙妙屋 第一季**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374576  
+  摘要: 10:00
+
+- **新米奇妙妙屋 第一季 中文配音**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374583  
+  摘要: 10:00
