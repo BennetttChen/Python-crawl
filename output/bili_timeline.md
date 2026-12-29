@@ -1,29 +1,5 @@
 # Bilibili PGC Timeline
 
-- **变形金刚：领袖之证 第二季 中文配音**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss6180  
-  摘要: 10:00
-
-- **新米奇妙妙屋 第一季**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss374576  
-  摘要: 10:00
-
-- **新米奇妙妙屋 第一季 中文配音**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss374583  
-  摘要: 10:00
-
-- **变形金刚：领袖之证 第二季**  
-  发布: 10:00  
-  来源: Bilibili Timeline (legacy)  
-  链接: https://www.bilibili.com/bangumi/play/ss391666  
-  摘要: 10:00
-
 - **新米奇妙妙屋 第一季**  
   发布: 10:00  
   来源: Bilibili Timeline (legacy)  
@@ -119,3 +95,27 @@
   来源: Bilibili Timeline (legacy)  
   链接: https://www.bilibili.com/bangumi/play/ss33378  
   摘要: 19:30
+
+- **名侦探柯南（中配）**  
+  发布: 19:30  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss33415  
+  摘要: 19:30
+
+- **新米奇妙妙屋 第一季**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374576  
+  摘要: 10:00
+
+- **新米奇妙妙屋 第一季 中文配音**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss374583  
+  摘要: 10:00
+
+- **家有怪可爱之大侦探 第一季**  
+  发布: 10:00  
+  来源: Bilibili Timeline (legacy)  
+  链接: https://www.bilibili.com/bangumi/play/ss396182  
+  摘要: 10:00
